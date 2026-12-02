@@ -19,6 +19,7 @@
     "@sveltepress/theme-default": "^8.12.0",
     "@sveltepress/vite": "^1.10.0",
     "@types/node": "^24.19.1",
+    "mdsvex-table": "^0.1.0",
     "svelte": "^5.57.1",
     "vite": "^8.3.2"
   }

@@ -1,17 +1,19 @@
 ---
-title: Welcome to Sveltepress
+title: SveltePress Custom Table Demo
 heroImage: /sveltepress@3x.png
-tagline: A simple, easy to use content centered site build tool with the full power of Sveltekit.
+tagline: Remapping Markdown tables to custom Svelte components (mdsvex-table) with a rehype plugin.
 actions:
-  - label: View on github
+  - label: Open Table Demo
     type: primary
-    to: https://github.com/SveltePress/sveltepress
+    to: /tables/
+  - label: SveltePress Issue #491
+    to: https://github.com/SveltePress/sveltepress/issues/491
     external: true
 features:
-  - title: Markdown centered
-    description: To help you can start writing with minimal configuration
-  - title: Build with Sveltekit
-    description: Preserve the full power of Sveltekit. So that you can do more than SSG
-  - title: Svelte in Markdown
-    description: Feel free to use svelte in markdown. Explore infinite possibilities.
+  - title: Generic rehype remapping
+    description: Swap any Markdown HTML element for a Svelte component in ~30 lines without writing a custom theme.
+  - title: Rich header markup preserved
+    description: Column headers containing custom Svelte SVG icons, inline code, and links stay intact in list mode.
+  - title: Standard SvelteKit layouts
+    description: Configure TableContext in any root or nested +layout.svelte, or switch adapters for SSR.
 ---
