@@ -1,3 +1,4 @@
+import process from 'node:process'
 import adapter from '@sveltejs/adapter-static'
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte'
 import { defaultTheme } from '@sveltepress/theme-default'
@@ -44,6 +45,8 @@ function remapElements(source: string, map: Record<string, string>) {
   }
 }
 
+const base = process.env.BASE_PATH ?? ''
+
 const config = defineConfig({
   plugins: [
     sveltepress({
@@ -85,6 +88,10 @@ const config = defineConfig({
         adapter: adapter({
           pages: 'dist',
         }),
+        paths: {
+          base,
+          relative: false,
+        },
       },
     }),
   ],
