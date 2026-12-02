@@ -1,0 +1,25 @@
+{
+  "name": "sveltepress-custom-table-demo",
+  "type": "module",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.17"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "prepare": "svelte-kit sync || echo ''"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "^4.0.0",
+    "@sveltejs/kit": "^3.0.0",
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@sveltepress/theme-default": "^8.12.0",
+    "@sveltepress/vite": "^1.10.0",
+    "@types/node": "^24.19.1",
+    "svelte": "^5.57.1",
+    "vite": "^8.3.2"
+  }
+}
